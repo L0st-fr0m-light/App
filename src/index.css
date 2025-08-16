@@ -4,10 +4,20 @@ body {
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
+  -webkit-app-region: drag; /* For Electron */
+  user-select: none;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+
+/* Custom title bar (for desktop) */
+.title-bar {
+  height: 30px;
+  background: #333;
+  -webkit-app-region: drag;
 }
